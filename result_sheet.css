@@ -92,7 +92,7 @@
 	margin			:2vw auto;
 	border			:none;
 	border-collapse	:separate;
-	border-spacing	:1vw;
+	border-spacing	:2vw;
 }
 
 .sheet_td,.sheet_td0{
@@ -100,14 +100,13 @@
 	font-size		:3.5vw;
 	color			:#72650f;
 	width			:35vw;
-	height			:6vw;
+	height			:5vw;
 	line-height		:7vw;
 	padding			:0.5vw;
 }
 
 .sheet_td0{
-	width		:20vw;
-	text-align	:center;
+	width		:18vw;
 }
 
 .pdf_menu{
