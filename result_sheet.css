@@ -44,14 +44,14 @@
 }
 
 
-.box2026_body{
+.sheet_body{
 	margin		:0;
 	padding		:0;
 	background	:#f0e0a0;
 	background	:#fafafa;
 }
 
-.box2026{
+.sheet{
 	width			:96vw;
 	border			:1px solid #303030;
 	background		:radial-gradient(#FFFFEC 70%,#e8e0b0 100%);
@@ -59,7 +59,7 @@
 	margin			:3vw auto;
 }
 
-.box2026_top{
+.sheet_top{
 	color		:#311500;
 	font-size	:8vw;
 	text-align	:center;
@@ -69,7 +69,7 @@
 	line-height	:10vw;
 }
 
-.box2026_title{
+.sheet_title{
 	color		:#311500;
 	font-size	:6vw;
 	text-align	:center;
@@ -78,7 +78,7 @@
 	width		:90vw;
 }
 
-.box2026_comm{
+.sheet_comm{
 	color		:#272622;
 	color		:#72650F;
 	font-size	:4vw;
@@ -88,14 +88,14 @@
 	width		:90vw;
 }
 
-.box2026_tbl{
+.sheet_tbl{
 	margin			:2vw auto;
 	border			:none;
 	border-collapse	:sepalate;
 	border-spacing	:1vw;
 }
 
-.box2026_td,.box2026_td0{
+.sheet_td,.sheet_td0{
 	border-bottom	:1px solid #988850;
 	font-size		:3.5vw;
 	color			:#72650f;
@@ -105,7 +105,7 @@
 	padding			:0.5vw;
 }
 
-.box2026_td0{
+.sheet_td0{
 	width		:20vw;
 	text-align	:center;
 }
