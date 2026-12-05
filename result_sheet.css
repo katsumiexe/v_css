@@ -92,16 +92,16 @@
 	margin			:2vw auto;
 	border			:none;
 	border-collapse	:separate;
-	border-spacing	:2vw;
+	border-spacing	:1.5vw;
 }
 
 .sheet_td,.sheet_td0{
 	border-bottom	:1px solid #988850;
 	font-size		:3.5vw;
 	color			:#72650f;
-	width			:35vw;
+	width			:33vw;
 	height			:5vw;
-	line-height		:7vw;
+	line-height		:5vw;
 	padding			:0.5vw;
 }
 
