@@ -48,12 +48,10 @@
 	flex		:1;
 	font-size	:9vw;
 	text-align	:center;
-	line-height	:20vw;
+	line-height	:22vw;
 	font-weight	:900;
 	font-family	:var(--serif);
 }
-
-
 
 .sheet_body{
 	margin		:0;
@@ -140,7 +138,7 @@
 .sheet_comm{
 	color		:#72650F;
 	text-align	:left;
-	margin		:1vw auto 5vw auto;
+	margin		:3vw auto;
 	width		:90vw;
 	color		:var(--a_color);
 	font-size	:var(--a_size);
