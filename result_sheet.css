@@ -29,7 +29,6 @@ body{
 	border		:none;
 	line-height	:20vw;
 	color		:var(--a_color);
-	font-weight	:600;
 }
 
 .h1,.h3,.h7,.h9{
