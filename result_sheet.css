@@ -25,6 +25,7 @@
 	border		:none;
 	line-height	:20vw;
 	color		:var(--gold);
+	font-weight	:600;
 }
 
 .h1,.h3,.h7,.h9{
@@ -33,7 +34,7 @@
 	font-family	:at_corner;
 }
 
-.h3{
+.h1{
 	transform:rotate(90deg);
 }
 
