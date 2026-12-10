@@ -1,13 +1,6 @@
 :root {
-	--bg		:#fcf5f0;
-	--paper		:#fffdfa;
-	--ink		:#432438;
-	--plum		:#752c51;
-	--plum-dark	:#561b3e;
-	--rose		:#d98d9d;
 	--gold		:#c89b55;
 	--gold-light:#e9d1a6;
-	--body-text	:#40333a;
 
 	--a_color	:#72650F;
 	--a_size	:4vw;
@@ -19,6 +12,33 @@
 
 	--serif		:'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', serif;
 	--sans		:'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif;
+}
+
+.page_frame_out{
+	width		:100%;
+	display		:flex;
+
+}
+.page_frame{
+	height		:20vw;
+	line-height	:20vw;
+	padding		:0;
+	border		:none;
+	line-height	:20vw;
+	font-weight	:900;
+	color		:var(--gold);
+}
+
+.h1,.h3,.h7,.h9{
+	flex-basis	:20vw;
+	font-size	:20vw;
+	font-family	:at_corner;
+}
+
+.h8{
+	flex		:1;
+	font-size	:6vw;
+	text-align	:center;
 }
 
 
