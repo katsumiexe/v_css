@@ -33,9 +33,14 @@
 	font-family	:at_corner;
 }
 
+.h3{
+	transform:rotate(90deg);
+}
+
 .h7{
 	transform:rotate(180deg);
 }
+
 .h9{
 	transform:rotate(-90deg);
 }
