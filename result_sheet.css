@@ -9,11 +9,11 @@
 	--gold-light:#e9d1a6;
 	--body-text	:#40333a;
 
-	--a_color	:#171707;
+	--a_color	:#72650F;
 	--a_size	:4vw;
 	--a_line	:5.5vw;
 
-	--b_color	:#171707;
+	--b_color	:#72650F;
 	--b_size	:3.5vw;
 	--b_line	:4.5vw;
 
@@ -124,11 +124,11 @@
 
 .sheet_td,.sheet_td0{
 	border-bottom	:1px solid #988850;
-	font-size		:3.5vw;
-	color			:#72650f;
+	color			:var(--b_color);
+	font-size		:var(--b_size);
+	line-height		:var(--b_line);
 	width			:33vw;
 	height			:5vw;
-	line-height		:5vw;
 	padding			:0.5vw;
 }
 
