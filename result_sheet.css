@@ -98,11 +98,11 @@
 }
 
 .sheet{
-	width			:96vw;
-	border			:1px solid #303030;
-	background		:radial-gradient(#FFFFEC 70%,#e8e0b0 100%);
-	box-shadow		:1vw 1vw 1vw rgba(30,30,30,0.5);
-	margin			:3vw auto;
+	width		:96vw;
+	border		:1px solid #303030;
+	background	:radial-gradient(#FFFFEC 70%,#e8e0b0 100%);
+	box-shadow	:1vw 1vw 1vw rgba(30,30,30,0.5);
+	margin		:3vw auto;
 }
 
 .sheet_top{
