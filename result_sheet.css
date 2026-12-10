@@ -33,15 +33,6 @@
 	width		:90vw;
 }
 
-.sheet_comm{
-	color		:#272622;
-	color		:#575757;
-	font-size	:3.5vw;
-	text-align	:left;
-	line-height	:5.5vw;
-	margin		:1vw auto;
-	width		:86vw;
-}
 
 
 .sheet_body{
@@ -77,6 +68,16 @@
 	margin		:5vw auto 2vw auto;
 	width		:90vw;
 }
+
+.sheet_comm_log{
+	color		:#72650F;
+	font-size	:3.5vw;
+	text-align	:left;
+	line-height	:5vw;
+	margin		:1vw auto;
+	width		:90vw;
+}
+
 
 .sheet_comm{
 	color		:#272622;
