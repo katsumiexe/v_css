@@ -13,6 +13,10 @@
 	--sans		:'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif;
 }
 
+body{
+	font-family	:var(--serif);
+}
+
 .page_frame_out{
 	width		:100%;
 	display		:flex;
@@ -24,7 +28,7 @@
 	padding		:0;
 	border		:none;
 	line-height	:20vw;
-	color		:var(--gold);
+	color		:var(--a_color);
 	font-weight	:600;
 }
 
