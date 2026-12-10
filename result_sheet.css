@@ -19,17 +19,16 @@
 
 }
 .page_frame{
-	height		:20vw;
-	line-height	:20vw;
+	height		:16vw;
+	line-height	:16vw;
 	padding		:0;
 	border		:none;
-	line-height	:20vw;
 	color		:var(--a_color);
 }
 
 .h1,.h3,.h7,.h9{
-	flex-basis	:20vw;
-	font-size	:20vw;
+	flex-basis	:16vw;
+	font-size	:16vw;
 	font-family	:at_corner;
 }
 
@@ -47,9 +46,9 @@
 
 .h8{
 	flex		:1;
-	font-size	:10vw;
+	font-size	:9vw;
 	text-align	:center;
-	line-height	:25vw;
+	line-height	:20vw;
 	font-weight	:900;
 	font-family	:var(--serif);
 }
