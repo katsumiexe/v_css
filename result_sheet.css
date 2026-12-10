@@ -1,6 +1,5 @@
 :root {
-	--gold		:#c89b55;
-	--gold-light:#e9d1a6;
+	--gold		:#c8b880;
 
 	--a_color	:#72650F;
 	--a_size	:4vw;
@@ -35,9 +34,16 @@
 	font-family	:at_corner;
 }
 
+.h7{
+	transform:rotate(180deg);
+}
+.h9{
+	transform:rotate(-90deg);
+}
+
 .h8{
 	flex		:1;
-	font-size	:6vw;
+	font-size	:10vw;
 	text-align	:center;
 }
 
