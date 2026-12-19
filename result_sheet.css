@@ -170,18 +170,6 @@
 	width		:18vw;
 }
 
-.pdf_menu{
-	position		:fixed;
-	bottom			:0vw;
-	left			:0;
-	right			:0;
-	margin			:auto;
-	width			:60vw;
-	height			:15vw;
-	border-radius	:2vw 2vw 0 0 ;
-	background		:#fafafa;
-	overflow		:hidden;
-}
 
 .pdf_title{
 	text-align		:center;
@@ -205,50 +193,45 @@
 	height			:120vw;
 }
 
-.pdf_menu_in{
-	position		:relative;
-	border-bottom	:2px solid #c0a080;
-	height			:13vw;
-	width			:80vw;
-	background		:#fafafa;
-	color			:#606060;
-	margin			:2vw auto 0 auto;
+.pdf_menu{
+	position		:fixed;
+	bottom			:0vw;
+	left			:0;
+	right			:0;
+	margin			:auto;
+	width			:96vw;
+	height			:8vw;
+	border-radius	:2vw 2vw 0 0 ;
+	background		:#0000c0;
+	overflow		:hidden;
+	display			:flex;
 }
 
 .pdf_menu_in_icon{
-	position	:absolute;
-	top			:0;
-	left		:0;
 	text-align	:center;
-	font-size	:12vw;
-	width		:12vw;
-	height		:14vw;
-	line-height	:14vw;
+	font-size	:8vw;
+	width		:8vw;
+	flex-basis	:8vw;
+	height		:10vw;
+	line-height	:10vw;
 }
 
 .pdf_menu_in_comm{
-	position	:absolute;
-	top			:6vw;
-	left		:13vw;
+	flex-basis	:40vw;
 	text-align	:left;
-	font-size	:4vw;
-	width		:46vw;
+	font-size	:5vw;
 	height		:8vw;
 	line-height	:8vw;
 	font-weight	:900;
 }
 
 .pdf_menu_in_at{
-	position	:absolute;
-	top			:1vw;
-	left		:13vw;
 	text-align	:left;
 	font-size	:3vw;
-	width		:46vw;
-	height		:4vw;
-	line-height	:4vw;
-	font-weight	:700;
+	height		:8;
+	line-height	:10;
 	color		:#c00000;
+	flex		:1
 }
 
 
