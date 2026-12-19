@@ -199,10 +199,10 @@
 	left			:0;
 	right			:0;
 	margin			:auto;
-	width			:88vw;
+	width			:70vw;
 	height			:8vw;
 	border-radius	:2vw 2vw 0 0 ;
-	background		:#e8e8e8;
+	background		:#800000;
 	overflow		:hidden;
 	display			:flex;
 	color			:#303020;
@@ -210,8 +210,8 @@
 
 .pdf_menu_in_icon{
 	text-align	:center;
-	font-size	:7vw;
-	width		:8vw;
+	font-size	:6vw;
+	width		:9vw;
 	flex-basis	:8vw;
 	height		:8vw;
 	line-height	:8vw;
