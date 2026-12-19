@@ -275,11 +275,13 @@
 .m_modal{
 	display		:none;
 	position	:fixed;
-	top			:8vh;
+	top			:4vh;
 	left		:3vw;
 	width		:94vw;
 	height		:150vw;
 	background	:#fafafa;
+	z-index		:100;
+	border		:1px solid #171717;
 }
 
 .m_no{
