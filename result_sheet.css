@@ -199,25 +199,26 @@
 	left			:0;
 	right			:0;
 	margin			:auto;
-	width			:96vw;
+	width			:88vw;
 	height			:8vw;
 	border-radius	:2vw 2vw 0 0 ;
-	background		:#0000c0;
+	background		:#e8e8e8;
 	overflow		:hidden;
 	display			:flex;
+	color			:#303020;
 }
 
 .pdf_menu_in_icon{
 	text-align	:center;
-	font-size	:8vw;
+	font-size	:7vw;
 	width		:8vw;
 	flex-basis	:8vw;
-	height		:10vw;
-	line-height	:10vw;
+	height		:8vw;
+	line-height	:8vw;
 }
 
 .pdf_menu_in_comm{
-	flex-basis	:40vw;
+	flex-basis	:36vw;
 	text-align	:left;
 	font-size	:5vw;
 	height		:8vw;
@@ -276,9 +277,11 @@
 	display		:none;
 	position	:fixed;
 	top			:4vh;
-	left		:3vw;
-	width		:94vw;
-	height		:150vw;
+	left		:0;
+	right		:0;
+	margin:auto;
+	width		:92vw;
+	height		:140vw;
 	background	:#fafafa;
 	z-index		:100;
 	border		:1px solid #171717;
