@@ -276,16 +276,27 @@
 .m_modal{
 	display		:none;
 	position	:fixed;
-	top			:4vh;
+	top			:2vh;
 	left		:0;
 	right		:0;
 	margin:auto;
 	width		:92vw;
-	height		:140vw;
+	height		:155vw;
 	background	:#fafafa;
 	z-index		:100;
 	border		:1px solid #171717;
 }
+
+.m_notice{
+	margin		:1vw;
+	padding		:1vw;
+	border		:1px solid #171717;
+	baclground	:#fafaf0;
+	font-size	:3vw;
+	line-height:4.2vw;
+	text-align:left;
+}
+
 
 .m_no{
 	width		:90vw;
