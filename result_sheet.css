@@ -202,10 +202,10 @@
 	width			:70vw;
 	height			:8vw;
 	border-radius	:2vw 2vw 0 0 ;
-	background		:#800000;
+	background		:#c0e0ff;
 	overflow		:hidden;
 	display			:flex;
-	color			:#303020;
+	color			:#171727;
 }
 
 .pdf_menu_in_icon{
