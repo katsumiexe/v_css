@@ -276,7 +276,7 @@
 .m_modal{
 	display		:none;
 	position	:fixed;
-	top			:8vh;
+	top			:10vh;
 	left		:0;
 	right		:0;
 	margin		:auto;
