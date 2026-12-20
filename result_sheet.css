@@ -531,7 +531,7 @@
 .result_head{
 	height		:14vw;
 	width		:100vw;
-	position	:absolute;
+	position	:fixed;
 	top			:50px;
 	left		:0;
 	z-index		: 101;
