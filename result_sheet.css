@@ -276,12 +276,12 @@
 .m_modal{
 	display		:none;
 	position	:fixed;
-	top			:2vh;
+	top			:8vh;
 	left		:0;
 	right		:0;
-	margin:auto;
+	margin		:auto;
 	width		:92vw;
-	height		:155vw;
+	height		:132vw;
 	background	:#fafafa;
 	z-index		:100;
 	border		:1px solid #171717;
@@ -526,3 +526,54 @@
 .m_modal_close2{
 	transform		:rotate(-45deg);
 }
+
+
+.result_head{
+	height		:14vw;
+	width		:100vw;
+	position	:absolute;
+	top			:50px;
+	left		:0;
+	z-index		: 101;
+	background	:
+		radial-gradient(circle at 10% 20%, #f0dbc3 0, transparent 45%), 
+		radial-gradient(circle at 100% 80%, #f7e7e0 0, transparent 60%), 
+		#f9eee8;
+	color		:#807010;
+	border-bottom:1px solid #504030;
+}
+
+.result_htitle{
+	height		:14vw;
+	line-height	:14vw;
+	width		:95vw;
+	text-align	:center;
+    font-size	:6vw;
+    font-weight	:800;
+    font-family	:'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', serif;
+	color		:#807010;
+}
+
+.result_back{
+	position	:absolute;
+	top			:0vw;
+	bottom		:0vw;
+	right		:1vw;
+	height		:9vw;
+	line-height	:9vw;
+	width		:14vw;
+	border		:1px solid #807010;
+	text-align	:center;
+    font-size	:4.5vw;
+    font-weight	:800;
+	color		:#807010;
+	text-decoration:none;
+	margin		:auto;
+	border-radius:1vw;
+}
+
+.result_top{
+	height		:14vw;
+	width		:100vw;
+}
+
